@@ -1,0 +1,619 @@
+/* VAT ID Check – Backend UI (Axolotl-Hausform, Hausfarbe Weinrot) */
+
+.axvat-wrap {
+	--axvat-accent: #9f1239;
+	--axvat-accent-2: #be123c;
+	--axvat-ink: #1e1e2e;
+	--axvat-muted: #6b7280;
+	--axvat-border: #e5e7eb;
+	--axvat-card: #ffffff;
+	max-width: 1100px;
+}
+
+/* Kopfbereich */
+.axvat-header {
+	margin: 16px 0 18px;
+	padding: 22px 26px;
+	border-radius: 14px;
+	background: linear-gradient(120deg, var(--axvat-accent) 0%, var(--axvat-accent-2) 100%);
+	color: #fff;
+	box-shadow: 0 10px 24px -12px rgba(159, 18, 57, 0.6);
+}
+
+.axvat-brand {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.axvat-logo {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 46px;
+	height: 46px;
+	border-radius: 12px;
+	background: rgba(255, 255, 255, 0.18);
+	font-weight: 800;
+	font-size: 18px;
+	letter-spacing: 0.5px;
+	backdrop-filter: blur(2px);
+}
+
+/* Axolotl-Maskottchen im Kopfbereich (darf leicht über den Rand ragen) */
+.axvat-logo-img {
+	height: 92px;
+	width: auto;
+	display: block;
+	margin: -20px 8px -20px -4px;
+	filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.25));
+}
+
+.axvat-brand-text h1 {
+	margin: 0;
+	padding: 0;
+	color: #fff;
+	font-size: 22px;
+	line-height: 1.2;
+}
+
+.axvat-brand-text p {
+	margin: 2px 0 0;
+	color: rgba(255, 255, 255, 0.85);
+	font-size: 13px;
+}
+
+/* Rechtshinweis */
+.axvat-legal {
+	margin: 0 0 18px;
+	padding: 14px 16px;
+	border-left: 4px solid var(--axvat-accent);
+	border-radius: 8px;
+	background: #fff1f2;
+	color: #4a1d2b;
+	font-size: 13px;
+	line-height: 1.55;
+}
+
+/* Layout: Haupt + Seitenspalte */
+.axvat-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 320px;
+	gap: 20px;
+	align-items: start;
+}
+
+@media (max-width: 960px) {
+	.axvat-layout {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Karten */
+.axvat-card {
+	position: relative;
+	margin: 0 0 18px;
+	padding: 20px 22px;
+	background: var(--axvat-card);
+	border: 1px solid var(--axvat-border);
+	border-radius: 12px;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.axvat-card--muted {
+	background: #fbfbfd;
+}
+
+/* Werbekarte in der Seitenspalte (ohne Schloss, siehe class-axvat-admin.php) */
+.axvat-card--promo {
+	border-color: rgba(159, 18, 57, 0.35);
+	background: linear-gradient(180deg, #fff 0%, #fff5f7 100%);
+}
+
+.axvat-card--promo .axvat-card-title .dashicons {
+	color: var(--axvat-accent);
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	margin-right: 4px;
+	vertical-align: -2px;
+}
+
+.axvat-card-title {
+	margin: 0 0 14px;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--axvat-ink);
+}
+
+.axvat-hint {
+	margin: 12px 0 0;
+	color: var(--axvat-muted);
+	font-size: 12.5px;
+	line-height: 1.5;
+}
+
+/* Auswahl (Modus) als klickbare Kacheln */
+.axvat-choice {
+	display: grid;
+	gap: 12px;
+}
+
+.axvat-option {
+	display: flex;
+	gap: 12px;
+	padding: 14px 16px;
+	border: 1.5px solid var(--axvat-border);
+	border-radius: 10px;
+	cursor: pointer;
+	transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+
+.axvat-option:hover {
+	border-color: #fda4af;
+}
+
+.axvat-option input {
+	margin: 3px 0 0;
+}
+
+.axvat-option input:checked ~ .axvat-option-body .axvat-option-title {
+	color: var(--axvat-accent);
+}
+
+/* aktive Kachel hervorheben */
+.axvat-option:has(input:checked) {
+	border-color: var(--axvat-accent);
+	background: #fff6f7;
+	box-shadow: 0 0 0 3px rgba(159, 18, 57, 0.08);
+}
+
+.axvat-option-body {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+}
+
+.axvat-option-title {
+	font-weight: 600;
+	color: var(--axvat-ink);
+}
+
+.axvat-option-desc {
+	font-size: 12.5px;
+	color: var(--axvat-muted);
+	line-height: 1.45;
+}
+
+/* Pills für Position/Größe */
+.axvat-corners {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.axvat-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 14px;
+	border: 1.5px solid var(--axvat-border);
+	border-radius: 999px;
+	cursor: pointer;
+	font-size: 13px;
+	transition: border-color 0.15s, background 0.15s;
+}
+
+.axvat-pill:hover {
+	border-color: #fda4af;
+}
+
+.axvat-pill:has(input:checked) {
+	border-color: var(--axvat-accent);
+	background: #fff6f7;
+	color: var(--axvat-accent);
+	font-weight: 600;
+}
+
+.axvat-pill input {
+	margin: 0;
+}
+
+/* Vorschau */
+.axvat-preview-card {
+	position: sticky;
+	top: 40px;
+}
+
+.axvat-preview-canvas {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	border-radius: 8px;
+	background:
+		repeating-linear-gradient(45deg, rgba(255,255,255,0.05) 0 12px, rgba(0,0,0,0.03) 12px 24px),
+		linear-gradient(135deg, #cbd5e1 0%, #94a3b8 55%, #64748b 100%);
+	box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+	overflow: hidden;
+}
+
+/* Premium-Teaser */
+.axvat-premium-teaser {
+	border: 1px solid #ffe4e6;
+	background: linear-gradient(180deg, #fff6f7 0%, #ffffff 100%);
+}
+
+.axvat-badge-pro {
+	display: inline-block;
+	margin-bottom: 8px;
+	padding: 3px 10px;
+	border-radius: 999px;
+	background: linear-gradient(120deg, var(--axvat-accent), var(--axvat-accent-2));
+	color: #fff;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.6px;
+}
+
+.axvat-feature-list {
+	margin: 4px 0 16px;
+	padding: 0;
+	list-style: none;
+}
+
+.axvat-feature-list li {
+	position: relative;
+	margin: 0 0 7px;
+	padding-left: 24px;
+	font-size: 13px;
+	color: #4a1d2b;
+}
+
+.axvat-feature-list li::before {
+	content: "✓";
+	position: absolute;
+	left: 0;
+	top: -1px;
+	width: 17px;
+	height: 17px;
+	line-height: 17px;
+	text-align: center;
+	border-radius: 50%;
+	background: #ffe4e6;
+	color: var(--axvat-accent);
+	font-size: 11px;
+	font-weight: 700;
+}
+
+.axvat-cta {
+	width: 100%;
+	text-align: center;
+}
+
+/* Premium-Felder (kommen vom Add-on) ins Kartenlayout einpassen */
+.axvat-main .form-table {
+	margin-top: 0;
+}
+
+/* Seiten-CTA in der Vorschauspalte */
+.axvat-side-cta {
+	background: linear-gradient(180deg, #fff6f7 0%, #ffffff 100%);
+	border-color: #ffe4e6;
+}
+
+.axvat-side-cta p {
+	margin: 10px 0 12px;
+	font-size: 13px;
+	color: #4a1d2b;
+}
+
+/* Tab-Leiste */
+.axvat-tabs {
+	display: flex;
+	gap: 4px;
+	margin: 0 0 18px;
+	border-bottom: 1px solid var(--axvat-border);
+}
+
+.axvat-tab {
+	appearance: none;
+	background: transparent;
+	border: 0;
+	border-bottom: 2.5px solid transparent;
+	margin-bottom: -1px;
+	padding: 11px 18px;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--axvat-muted);
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+}
+
+.axvat-tab:hover {
+	color: var(--axvat-ink);
+}
+
+.axvat-tab.is-active {
+	color: var(--axvat-accent);
+	border-bottom-color: var(--axvat-accent);
+}
+
+.axvat-tab--pro .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.axvat-tab--pro {
+	color: var(--axvat-accent);
+}
+
+.axvat-tab--on {
+	color: #1a7f37;
+}
+
+.axvat-tab--on .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	color: #1a7f37;
+}
+
+.axvat-side-ok {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	background: #f0fbf3;
+	border-color: #b7e4c7;
+	color: #1a7f37;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.axvat-side-ok .dashicons {
+	color: #1a7f37;
+}
+
+/* Premium-Schaufenster */
+.axvat-locked-intro,
+.axvat-locked-foot {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	flex-wrap: wrap;
+	padding: 22px 24px;
+	border-radius: 12px;
+	background: linear-gradient(120deg, #fff1f2, #fff5f6);
+	border: 1px solid #ffe4e6;
+}
+
+.axvat-locked-intro { margin-bottom: 18px; }
+.axvat-locked-foot  { margin-top: 4px; }
+
+.axvat-locked-intro h2 {
+	margin: 8px 0 4px;
+	font-size: 20px;
+	color: var(--axvat-ink);
+}
+
+.axvat-locked-intro p {
+	margin: 0;
+	color: #5c2a39;
+	font-size: 13.5px;
+	max-width: 640px;
+}
+
+.axvat-locked-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 18px;
+	margin: 0 0 18px;
+}
+
+/* Premium-Vorstellung (reine Info-Liste, keine Bedienelemente) */
+.axvat-pro-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 14px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.axvat-pro-list li {
+	display: flex;
+	gap: 12px;
+	padding: 16px 18px;
+	border: 1px solid var(--axvat-border);
+	border-radius: 12px;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.axvat-pro-list li > .dashicons {
+	flex: 0 0 auto;
+	color: var(--axvat-accent);
+	font-size: 22px;
+	width: 22px;
+	height: 22px;
+}
+
+.axvat-pro-text {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	min-width: 0;
+}
+
+.axvat-pro-text strong {
+	font-size: 14px;
+	color: var(--axvat-ink);
+}
+
+.axvat-pro-text span {
+	font-size: 12.5px;
+	color: var(--axvat-muted);
+	line-height: 1.5;
+}
+
+/* Gesperrte Feature-Karte */
+.axvat-feature-card {
+	position: relative;
+	padding: 18px 20px;
+	border: 1px solid var(--axvat-border);
+	border-radius: 12px;
+	background: #fff;
+	overflow: hidden;
+}
+
+.axvat-feature-card::after {
+	/* dezenter „gesperrt"-Schleier */
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: repeating-linear-gradient(-45deg, rgba(159,18,57,0.03) 0 10px, transparent 10px 20px);
+	pointer-events: none;
+}
+
+.axvat-lock-badge {
+	position: absolute;
+	top: 12px;
+	right: 12px;
+	width: 30px;
+	height: 30px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	background: #fff1f2;
+	color: var(--axvat-accent);
+	z-index: 2;
+}
+
+.axvat-lock-badge .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.axvat-fc-head {
+	display: flex;
+	align-items: center;
+	gap: 9px;
+	padding-right: 34px;
+}
+
+.axvat-fc-head .dashicons {
+	color: var(--axvat-accent);
+}
+
+.axvat-fc-head h3 {
+	margin: 0;
+	font-size: 15px;
+	color: var(--axvat-ink);
+}
+
+.axvat-fc-desc {
+	margin: 6px 0 14px;
+	font-size: 12.5px;
+	color: var(--axvat-muted);
+	line-height: 1.5;
+}
+
+.axvat-fc-controls {
+	display: grid;
+	gap: 10px;
+	opacity: 0.7;
+	filter: grayscale(0.15);
+}
+
+.axvat-lk-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	font-size: 12.5px;
+	color: #374151;
+}
+
+.axvat-lk-row > span:first-child {
+	flex: 1 1 auto;
+}
+
+.axvat-lk-row input[type="text"],
+.axvat-lk-row select {
+	max-width: 150px;
+}
+
+.axvat-lk-row input[type="range"] {
+	max-width: 130px;
+}
+
+.axvat-lk-row .button[aria-disabled="true"] {
+	pointer-events: none;
+	opacity: 0.9;
+}
+
+.axvat-swatch {
+	width: 20px;
+	height: 20px;
+	border-radius: 5px;
+	border: 1px solid rgba(0,0,0,0.15);
+	display: inline-block;
+}
+
+/* optischer Schalter */
+.axvat-switch {
+	position: relative;
+	width: 38px;
+	height: 20px;
+	border-radius: 999px;
+	background: #d1d5db;
+	flex: 0 0 auto;
+	transition: background 0.15s;
+}
+
+.axvat-switch.is-on {
+	background: var(--axvat-accent);
+}
+
+.axvat-switch-knob {
+	position: absolute;
+	top: 2px;
+	left: 2px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0,0,0,0.25);
+	transition: left 0.15s;
+}
+
+.axvat-switch.is-on .axvat-switch-knob {
+	left: 20px;
+}
+
+.axvat-lk-warn {
+	margin: 4px 0 0;
+	padding: 8px 10px;
+	border-radius: 8px;
+	background: #fff7ed;
+	border: 1px solid #fed7aa;
+	color: #9a3412;
+	font-size: 12px;
+	line-height: 1.45;
+	display: flex;
+	gap: 7px;
+	opacity: 1;
+}
+
+.axvat-lk-warn .dashicons {
+	flex: 0 0 auto;
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}

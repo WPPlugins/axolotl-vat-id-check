@@ -1,0 +1,13 @@
+<wpml-config>
+	<!--
+		WPML liest diese Datei und zeigt die Werte dann unter
+		WPML → Zeichenfolgen-Übersetzung → Admin-Texte zur Übersetzung an.
+		Betroffen sind die drei Einstellungen, die als Text beim Kunden landen.
+		Die Oberfläche selbst kommt aus den .mo-Dateien in languages/.
+	-->
+	<admin-texts>
+		<key name="axvat_field_label" />
+		<key name="axvat_field_description" />
+		<key name="axvat_notice_text" />
+	</admin-texts>
+</wpml-config>

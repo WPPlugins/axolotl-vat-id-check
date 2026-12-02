@@ -1,0 +1,397 @@
+# Copyright (C) 2026 medienvirus
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Axolotl VAT ID Check for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://medienvirus.de/\n"
+"Last-Translator: medienvirus <info@medienvirus.de>\n"
+"Language-Team: medienvirus <info@medienvirus.de>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-18T10:31:27+00:00\n"
+"X-Domain: axolotl-vat-id-check\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: includes/class-axvat-migration.php:123
+msgid "%d setting taken over."
+msgid_plural "%d settings taken over."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-axvat-check.php:101
+msgid "%s is a required field."
+msgstr ""
+
+#: includes/class-axvat-check.php:219 includes/class-axvat-field.php:325
+msgid "%s is not a valid VAT number."
+msgstr ""
+
+#: includes/class-axvat-admin.php:278
+msgid "A customer says their number is valid? With Premium you ask VIES right here, past the cache, and see name, address and the time the answer took."
+msgstr ""
+
+#: includes/class-axvat-settings.php:142
+msgid "A number confirmed as valid is not asked again within this period. Numbers that came back invalid are kept for one hour only."
+msgstr ""
+
+#: includes/class-axvat-settings.php:284
+msgid "Accept the order and remove VAT"
+msgstr ""
+
+#: includes/class-axvat-settings.php:283
+msgid "Accept the order, but charge VAT"
+msgstr ""
+
+#: includes/class-axvat-settings.php:98
+msgid "Allow numbers without a country code"
+msgstr ""
+
+#: includes/class-axvat-settings.php:317
+msgid "Already taken over on %s. Running it again overwrites the settings above."
+msgstr ""
+
+#: includes/class-axvat-admin.php:249
+msgid "Also in WooCommerce"
+msgstr ""
+
+#: includes/class-axvat-settings.php:127
+msgid "Also remove VAT for businesses in your base country. For a German shop selling to German businesses this is usually wrong."
+msgstr ""
+
+#: includes/class-axvat-admin.php:296
+msgid "Ask VIES directly from the backend, past the cache, when a customer insists their number is valid. Shows name, address and response time."
+msgstr ""
+
+#: includes/class-axvat-admin.php:306
+msgid "Asks the Bundeszentralamt für Steuern, which confirms company name and address along with the number, and files the confirmation with the order."
+msgstr ""
+
+#: includes/class-axvat-migration.php:131
+msgid "Axolotl VAT ID Check and WooCommerce EU VAT Number are both active. Both ask for a VAT number at checkout – deactivate one of them."
+msgstr ""
+
+#: axolotl-vat-id-check.php:104
+msgid "Axolotl VAT ID Check needs WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-axvat-settings.php:76
+msgid "Business customers only"
+msgstr ""
+
+#: includes/class-axvat-admin.php:295
+msgid "Check a number by hand"
+msgstr ""
+
+#: includes/class-axvat-settings.php:104
+msgid "Check and tax"
+msgstr ""
+
+#: includes/class-axvat-order.php:152
+msgid "Checked on %s"
+msgstr ""
+
+#: includes/class-axvat-settings.php:242
+msgid "Collects a VAT identification number at checkout, verifies it against the VIES service of the European Commission and removes VAT for valid intra-community business customers. The same settings, a number check and the premium features are on the plugin's own page: %s"
+msgstr ""
+
+#: includes/class-axvat-settings.php:321
+msgid "Copies field label, handling, countries and the B2B switch. Nothing is changed in the old extension."
+msgstr ""
+
+#: includes/class-axvat-settings.php:90
+msgid "Country code"
+msgstr ""
+
+#: includes/class-axvat-settings.php:84
+msgid "Customers who enter a VAT number must also enter a company name. Make sure the company field is visible at checkout."
+msgstr ""
+
+#: includes/class-axvat-settings.php:134
+msgid "Decide by the shipping country instead of the billing country."
+msgstr ""
+
+#: includes/class-axvat-admin.php:311
+msgid "Enter your own VAT number once; every check then returns an official request identifier, stored on the order."
+msgstr ""
+
+#: includes/class-axvat-admin.php:321
+msgid "Every check with date, answer and proof, as a list in the backend and as a CSV export for your accounting."
+msgstr ""
+
+#: includes/class-axvat-settings.php:105
+msgid "Every number is checked against VIES, the VAT register of the European Commission. These settings decide what happens with the answer."
+msgstr ""
+
+#: includes/class-axvat-settings.php:69
+msgid "Field description"
+msgstr ""
+
+#: includes/class-axvat-settings.php:61
+msgid "Field label"
+msgstr ""
+
+#: includes/class-axvat-admin.php:330
+msgid "Finer rules"
+msgstr ""
+
+#: includes/class-axvat-admin.php:342
+msgid "Get Premium"
+msgstr ""
+
+#: includes/class-axvat-settings.php:108
+msgid "Invalid number"
+msgstr ""
+
+#: includes/class-axvat-settings.php:140
+msgid "Keep results for"
+msgstr ""
+
+#: includes/class-axvat-admin.php:331
+msgid "Limit the check to certain countries, tax classes or customer roles, and write your own messages."
+msgstr ""
+
+#: includes/class-axvat-admin.php:320
+msgid "Log and export"
+msgstr ""
+
+#: includes/class-axvat-settings.php:77
+msgid "Make the VAT number a required field. This applies to customers in the EU only – a customer in Switzerland or the USA has no EU VAT number and can order without one."
+msgstr ""
+
+#: includes/class-axvat-admin.php:276
+msgid "More with Premium"
+msgstr ""
+
+#: includes/class-axvat-admin.php:181
+msgid "Note:"
+msgstr ""
+
+#: includes/class-axvat-admin.php:300
+msgid "Number and note in customer emails"
+msgstr ""
+
+#: includes/class-axvat-admin.php:316
+msgid "Numbers are checked again after a period you choose, and you get a note when one stops being valid."
+msgstr ""
+
+#: includes/class-axvat-migration.php:132 includes/class-axvat-migration.php:143
+msgid "Open settings"
+msgstr ""
+
+#: includes/class-axvat-admin.php:337
+msgid "PREMIUM"
+msgstr ""
+
+#: includes/class-axvat-check.php:123
+msgid "Please enter %1$s including the country code, for example %2$s."
+msgstr ""
+
+#: includes/class-axvat-check.php:134
+msgid "Please enter a company name as well, because you entered a %s."
+msgstr ""
+
+#: includes/class-axvat-admin.php:191
+msgid "Premium features"
+msgstr ""
+
+#: includes/class-axvat-admin.php:339
+msgid "Premium is a separate add-on. This free plugin stays fully usable on its own – Premium adds the manual check, the number in your customer emails, the qualified confirmation and the proof for your accounting."
+msgstr ""
+
+#: includes/class-axvat-admin.php:305
+msgid "Qualified confirmation from the German tax office"
+msgstr ""
+
+#: includes/class-axvat-admin.php:315
+msgid "Re-check returning customers"
+msgstr ""
+
+#: includes/class-axvat-admin.php:325
+msgid "Registers outside VIES"
+msgstr ""
+
+#: includes/class-axvat-settings.php:282
+msgid "Reject the order and show an error"
+msgstr ""
+
+#: includes/class-axvat-settings.php:126
+msgid "Remove VAT in your own country"
+msgstr ""
+
+#: includes/class-axvat-settings.php:83
+msgid "Require a company name"
+msgstr ""
+
+#: includes/class-axvat-settings.php:97
+msgid "Require the country code, for example DE123456789"
+msgstr ""
+
+#: includes/class-axvat-admin.php:214
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-axvat-admin.php:281
+msgid "See Premium"
+msgstr ""
+
+#: includes/class-axvat-settings.php:117
+msgid "Service unavailable"
+msgstr ""
+
+#: axolotl-vat-id-check.php:129 includes/class-axvat-admin.php:187
+msgid "Settings"
+msgstr ""
+
+#: includes/class-axvat-migration.php:142
+msgid "Settings of WooCommerce EU VAT Number were found. Axolotl VAT ID Check can take them over."
+msgstr ""
+
+#: includes/class-axvat-settings.php:158
+msgid "Settings of the old extension"
+msgstr ""
+
+#: includes/class-axvat-settings.php:159
+msgid "Settings of “WooCommerce EU VAT Number” were found on this site."
+msgstr ""
+
+#: includes/class-axvat-admin.php:177
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-axvat-settings.php:70
+msgid "Shown below the field. Leave empty for no description."
+msgstr ""
+
+#: includes/class-axvat-admin.php:326
+msgid "Switzerland, Norway and the United Kingdom keep their own registers. Premium asks those as well."
+msgstr ""
+
+#: includes/class-axvat-settings.php:304
+msgid "Take over settings"
+msgstr ""
+
+#: includes/class-axvat-settings.php:309
+msgid "Take over settings from WooCommerce EU VAT Number"
+msgstr ""
+
+#: includes/class-axvat-admin.php:301
+msgid "The VAT number appears in the order emails and on the order confirmation, together with your note on the tax-free intra-community supply."
+msgstr ""
+
+#: includes/class-axvat-blocks.php:155
+msgid "The VAT number could not be accepted."
+msgstr ""
+
+#: includes/class-axvat-check.php:146
+msgid "The VAT number starts with %1$s but your address is in %2$s. Please check both."
+msgstr ""
+
+#: includes/class-axvat-settings.php:57
+msgid "The field at checkout"
+msgstr ""
+
+#: includes/class-axvat-admin.php:360
+msgid "The free plugin keeps checking against VIES, removing VAT and recording the result. Nothing here stops working without Premium."
+msgstr ""
+
+#: includes/class-axvat-settings.php:62
+msgid "The label of the field at checkout and in the customer account."
+msgstr ""
+
+#: includes/class-axvat-admin.php:251
+msgid "The same settings are available where shop owners look for tax matters:"
+msgstr ""
+
+#: includes/class-axvat-admin.php:182
+msgid "This plugin performs the check and records the answer. Whether a delivery is tax-free in your specific case is a tax question, not a technical one."
+msgstr ""
+
+#: includes/class-axvat-settings.php:133
+msgid "Use the shipping country"
+msgstr ""
+
+#: includes/class-axvat-admin.php:61 includes/class-axvat-admin.php:62 includes/class-axvat-admin.php:162 includes/class-axvat-settings.php:243
+msgid "VAT ID Check"
+msgstr ""
+
+#: includes/class-axvat-settings.php:43 includes/class-axvat-settings.php:239
+msgid "VAT ID check"
+msgstr ""
+
+#: includes/helpers.php:137
+msgctxt "Default field label"
+msgid "VAT number"
+msgstr ""
+
+#: includes/class-axvat-order.php:161
+msgid "VAT was charged on this order."
+msgstr ""
+
+#: includes/class-axvat-order.php:160
+msgid "VAT was removed from this order."
+msgstr ""
+
+#: includes/class-axvat-admin.php:310
+msgid "VIES consultation number"
+msgstr ""
+
+#: includes/class-axvat-order.php:142
+msgid "VIES consultation number: %s"
+msgstr ""
+
+#: includes/class-axvat-check.php:211
+msgid "We could not reach the EU VAT validation service to check %s. Please try again in a few minutes."
+msgstr ""
+
+#: includes/class-axvat-settings.php:118
+msgid "What happens when VIES cannot be reached. VIES has maintenance windows and slow member states, so rejecting every order can cost you sales."
+msgstr ""
+
+#: includes/class-axvat-settings.php:109
+msgid "What happens when the register answers that the number is not valid."
+msgstr ""
+
+#: includes/class-axvat-admin.php:338
+msgid "What you get with Premium"
+msgstr ""
+
+#: includes/class-axvat-settings.php:58
+msgid "What your customers see and what they have to fill in."
+msgstr ""
+
+#: includes/class-axvat-settings.php:91
+msgid "With the country code the number can be checked exactly as the register holds it. Without it, the country of the customer address is assumed."
+msgstr ""
+
+#: includes/class-axvat-admin.php:255
+msgid "WooCommerce → Settings → Tax"
+msgstr ""
+
+#: includes/class-axvat-admin.php:108 includes/class-axvat-migration.php:99
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-axvat-admin.php:166
+msgid "by medienvirus · Version %s"
+msgstr ""
+
+#: includes/class-axvat-order.php:122 includes/class-axvat-order.php:243
+msgid "could not be checked"
+msgstr ""
+
+#: includes/class-axvat-order.php:121
+msgid "could not be checked (the register did not answer in time)"
+msgstr ""
+
+#: includes/class-axvat-settings.php:141
+msgid "days"
+msgstr ""
+
+#: includes/class-axvat-order.php:126 includes/class-axvat-order.php:249
+msgid "not valid"
+msgstr ""
+
+#: includes/class-axvat-order.php:124 includes/class-axvat-order.php:246
+msgid "valid"
+msgstr ""
